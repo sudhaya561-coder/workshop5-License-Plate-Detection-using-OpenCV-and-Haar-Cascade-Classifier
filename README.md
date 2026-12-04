@@ -1,4 +1,6 @@
-# License Plate Detection Using OpenCV and Haar Cascade Classifier
+# WORKSHOP 5 :License Plate Detection Using OpenCV and Haar Cascade Classifier
+# NAME : UDHAYA S
+# REG NO : 212225230287
 
 ## Aim
 
@@ -141,7 +143,6 @@ else:
 ### output :
 <img width="560" height="801" alt="image" src="https://github.com/user-attachments/assets/6f7f341c-cd2d-45a5-869c-5421a51e7425" /><br>
 
-![Uploading image.png…]()
 
 
     
